@@ -1,0 +1,433 @@
+{
+  "districtId": "U0508",
+  "districtName": "NEW DELHI",
+  "acNumber": 38,
+  "acName": "DELHI CANTT",
+  "parts": [
+    {
+      "partId": 31843,
+      "partNumber": 1,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31844,
+      "partNumber": 2,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31845,
+      "partNumber": 3,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31846,
+      "partNumber": 4,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31847,
+      "partNumber": 5,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31848,
+      "partNumber": 6,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31849,
+      "partNumber": 7,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31850,
+      "partNumber": 8,
+      "partName": "CB NARAINA"
+    },
+    {
+      "partId": 31851,
+      "partNumber": 9,
+      "partName": "OLD NANGAL"
+    },
+    {
+      "partId": 31852,
+      "partNumber": 10,
+      "partName": "OLD NANGAL"
+    },
+    {
+      "partId": 31853,
+      "partNumber": 11,
+      "partName": "OLD NANGAL"
+    },
+    {
+      "partId": 31854,
+      "partNumber": 12,
+      "partName": "OLD NANGAL"
+    },
+    {
+      "partId": 31855,
+      "partNumber": 13,
+      "partName": "OLD NANGAL"
+    },
+    {
+      "partId": 31856,
+      "partNumber": 14,
+      "partName": "PANCHVATI"
+    },
+    {
+      "partId": 31857,
+      "partNumber": 15,
+      "partName": "PINTO PARK"
+    },
+    {
+      "partId": 31858,
+      "partNumber": 16,
+      "partName": "SADAR BAZAR"
+    },
+    {
+      "partId": 31859,
+      "partNumber": 17,
+      "partName": "CVD LINE SADAR BAZAR"
+    },
+    {
+      "partId": 31860,
+      "partNumber": 18,
+      "partName": "CVD LINE SADAR BAZAR"
+    },
+    {
+      "partId": 31861,
+      "partNumber": 19,
+      "partName": "SADAR BAZAR"
+    },
+    {
+      "partId": 31862,
+      "partNumber": 20,
+      "partName": "SADAR BAZAR"
+    },
+    {
+      "partId": 31863,
+      "partNumber": 21,
+      "partName": "SADAR BAZAR"
+    },
+    {
+      "partId": 31864,
+      "partNumber": 22,
+      "partName": "SADAR BAZAR"
+    },
+    {
+      "partId": 31865,
+      "partNumber": 23,
+      "partName": "SADAR BAZAR"
+    },
+    {
+      "partId": 31866,
+      "partNumber": 24,
+      "partName": "DHOBI GHAT KIRBY PLACE"
+    },
+    {
+      "partId": 31867,
+      "partNumber": 25,
+      "partName": "DHOBI GHAT KIRBY PLACE"
+    },
+    {
+      "partId": 31868,
+      "partNumber": 26,
+      "partName": "DHOBI GHAT KIRBY PLACE"
+    },
+    {
+      "partId": 31869,
+      "partNumber": 27,
+      "partName": "DHOBI GHAT KIRBY PLACE"
+    },
+    {
+      "partId": 31870,
+      "partNumber": 28,
+      "partName": "COD ME LINE KIRBY PLACE"
+    },
+    {
+      "partId": 31871,
+      "partNumber": 29,
+      "partName": "BRAR SQUARE"
+    },
+    {
+      "partId": 31872,
+      "partNumber": 30,
+      "partName": "URI ENCLAVE"
+    },
+    {
+      "partId": 31873,
+      "partNumber": 31,
+      "partName": "URI ENCLAVE"
+    },
+    {
+      "partId": 31874,
+      "partNumber": 32,
+      "partName": "URI ENCLAVE"
+    },
+    {
+      "partId": 31875,
+      "partNumber": 33,
+      "partName": "KABUL LINE"
+    },
+    {
+      "partId": 31876,
+      "partNumber": 34,
+      "partName": "GOPI NATH BAZAR"
+    },
+    {
+      "partId": 31877,
+      "partNumber": 35,
+      "partName": "ROCK  VIEW"
+    },
+    {
+      "partId": 31878,
+      "partNumber": 36,
+      "partName": "MEHRAM NAGAR"
+    },
+    {
+      "partId": 31879,
+      "partNumber": 37,
+      "partName": "MEHRAM NAGAR"
+    },
+    {
+      "partId": 31880,
+      "partNumber": 38,
+      "partName": "MEHRAM NAGAR"
+    },
+    {
+      "partId": 31881,
+      "partNumber": 39,
+      "partName": "MEHRAM NAGAR"
+    },
+    {
+      "partId": 31882,
+      "partNumber": 40,
+      "partName": "MEHRAM NAGAR"
+    },
+    {
+      "partId": 31883,
+      "partNumber": 41,
+      "partName": "MEHRAM NAGAR"
+    },
+    {
+      "partId": 31884,
+      "partNumber": 42,
+      "partName": "JHARERA VILLAGE"
+    },
+    {
+      "partId": 31885,
+      "partNumber": 43,
+      "partName": "JHARERA VILLAGE"
+    },
+    {
+      "partId": 31886,
+      "partNumber": 44,
+      "partName": "JHARERA VILLAGE"
+    },
+    {
+      "partId": 31887,
+      "partNumber": 45,
+      "partName": "JHARERA VILLAGE"
+    },
+    {
+      "partId": 31888,
+      "partNumber": 46,
+      "partName": "JHARERA VILLAGE"
+    },
+    {
+      "partId": 31889,
+      "partNumber": 47,
+      "partName": "JHARERA VILLAGE"
+    },
+    {
+      "partId": 31890,
+      "partNumber": 48,
+      "partName": "JHARERA VILLAGE"
+    },
+    {
+      "partId": 31891,
+      "partNumber": 49,
+      "partName": "ARJUN VIHAR"
+    },
+    {
+      "partId": 31892,
+      "partNumber": 50,
+      "partName": "GOPINATH BAZAR"
+    },
+    {
+      "partId": 31893,
+      "partNumber": 51,
+      "partName": "SUBROTO PARK"
+    },
+    {
+      "partId": 31894,
+      "partNumber": 52,
+      "partName": "SUBROTO PARK"
+    },
+    {
+      "partId": 31895,
+      "partNumber": 53,
+      "partName": "SUBROTO PARK"
+    },
+    {
+      "partId": 31896,
+      "partNumber": 54,
+      "partName": "SUBROTO PARK"
+    },
+    {
+      "partId": 31897,
+      "partNumber": 55,
+      "partName": "SUBROTO PARK"
+    },
+    {
+      "partId": 31898,
+      "partNumber": 56,
+      "partName": "DHAULA KUAN"
+    },
+    {
+      "partId": 31899,
+      "partNumber": 57,
+      "partName": "MANAS MARG BAPU DHAM"
+    },
+    {
+      "partId": 31900,
+      "partNumber": 58,
+      "partName": "BAPU DHAM CHANAKYA PURI"
+    },
+    {
+      "partId": 31901,
+      "partNumber": 59,
+      "partName": "BAPU DHAM"
+    },
+    {
+      "partId": 31902,
+      "partNumber": 60,
+      "partName": "VINAY MARG"
+    },
+    {
+      "partId": 31903,
+      "partNumber": 61,
+      "partName": "MOTI BAGH - I"
+    },
+    {
+      "partId": 31904,
+      "partNumber": 62,
+      "partName": "MOTI BAGH - I"
+    },
+    {
+      "partId": 31905,
+      "partNumber": 63,
+      "partName": "MOTI BAGH - I"
+    },
+    {
+      "partId": 31906,
+      "partNumber": 64,
+      "partName": "MOTI BAGH -1"
+    },
+    {
+      "partId": 31907,
+      "partNumber": 65,
+      "partName": "MOTI BAGH - I"
+    },
+    {
+      "partId": 31908,
+      "partNumber": 66,
+      "partName": "RK PURAM SECTOR-13"
+    },
+    {
+      "partId": 31909,
+      "partNumber": 67,
+      "partName": "MOTI BAGH -1"
+    },
+    {
+      "partId": 31910,
+      "partNumber": 68,
+      "partName": "RK PURAM SECTOR-13"
+    },
+    {
+      "partId": 31911,
+      "partNumber": 69,
+      "partName": "NETAJI NAGAR"
+    },
+    {
+      "partId": 31912,
+      "partNumber": 70,
+      "partName": "NEW MOTI BAGH"
+    },
+    {
+      "partId": 31927,
+      "partNumber": 71,
+      "partName": "NEW MOTI BAGH"
+    },
+    {
+      "partId": 31913,
+      "partNumber": 72,
+      "partName": "NETAJI NAGAR"
+    },
+    {
+      "partId": 31914,
+      "partNumber": 73,
+      "partName": "BAPU DHAM CHANAKYA PURI"
+    },
+    {
+      "partId": 31915,
+      "partNumber": 74,
+      "partName": "BAPU DHAM CHANAKYA PURI"
+    },
+    {
+      "partId": 31916,
+      "partNumber": 75,
+      "partName": "BAPU DHAM CHANAKYA PURI"
+    },
+    {
+      "partId": 31917,
+      "partNumber": 76,
+      "partName": "BAPU DHAM"
+    },
+    {
+      "partId": 31918,
+      "partNumber": 77,
+      "partName": "BAPU DHAM"
+    },
+    {
+      "partId": 31919,
+      "partNumber": 78,
+      "partName": "SARDAR PATEL MARG"
+    },
+    {
+      "partId": 31920,
+      "partNumber": 79,
+      "partName": "SARDAR PATEL MARG"
+    },
+    {
+      "partId": 31921,
+      "partNumber": 80,
+      "partName": "CHANAKYA PURI"
+    },
+    {
+      "partId": 31922,
+      "partNumber": 81,
+      "partName": "CHANAKYA PURI"
+    },
+    {
+      "partId": 31923,
+      "partNumber": 82,
+      "partName": "KAUTILYA MARG"
+    },
+    {
+      "partId": 31924,
+      "partNumber": 83,
+      "partName": "CHANAKYA PURI"
+    },
+    {
+      "partId": 31925,
+      "partNumber": 84,
+      "partName": "SATYA MARG"
+    },
+    {
+      "partId": 31926,
+      "partNumber": 85,
+      "partName": "SATYA MARG"
+    }
+  ]
+}
